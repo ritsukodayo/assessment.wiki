@@ -7,4 +7,4 @@
 Chrome でしか動作しません。
 
 ### 診断結果
-[](Results)
+[https://github.com/ritsukodayo/assessment/wiki/result](Results)
