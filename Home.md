@@ -7,4 +7,4 @@
 Chrome でしか動作しません。
 
 ### 診断結果
-[result](result)
+[こちら](result)
